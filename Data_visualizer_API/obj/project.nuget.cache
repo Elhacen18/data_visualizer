@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "KEi8+Z5oh3JOuk4VeB1KAB9Ck4Wzm0aafu9A+838zVJo5chq4bXJvMZwDKZZeUPRAXC6WVViQnE3mgk0MH+5QQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\elhac\\Desktop\\Projects\\data_visualizer_project\\Data_visualizer\\Data_visualizer_API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\elhac\\.nuget\\packages\\microsoft.extensions.apidescription.server\\6.0.5\\microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "C:\\Users\\elhac\\.nuget\\packages\\microsoft.openapi\\1.2.3\\microsoft.openapi.1.2.3.nupkg.sha512",
+    "C:\\Users\\elhac\\.nuget\\packages\\swashbuckle.aspnetcore\\6.4.0\\swashbuckle.aspnetcore.6.4.0.nupkg.sha512",
+    "C:\\Users\\elhac\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\6.4.0\\swashbuckle.aspnetcore.swagger.6.4.0.nupkg.sha512",
+    "C:\\Users\\elhac\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\6.4.0\\swashbuckle.aspnetcore.swaggergen.6.4.0.nupkg.sha512",
+    "C:\\Users\\elhac\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\6.4.0\\swashbuckle.aspnetcore.swaggerui.6.4.0.nupkg.sha512"
+  ],
+  "logs": []
+}
